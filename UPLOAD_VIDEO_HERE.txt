@@ -1,0 +1,4 @@
+Upload your combined 30-second MP4 video into this folder and name it exactly:
+smart-classroom-intro.mp4
+
+The homepage loads: videos/smart-classroom-intro.mp4
